@@ -1,0 +1,158 @@
+.nav-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0px 8px;
+  font-weight: 400;
+  font-size: 12px;
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell,
+    "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+
+.me-auto {
+  margin-right: 0px !important ;
+}
+.navbar-brand {
+  color: #0a66c2;
+  font-weight: 600;
+}
+.bi-linkedin {
+  color: #0a66c2;
+  margin-left: 5px;
+}
+.btn-div {
+  display: flex;
+  gap: 8px;
+}
+.sign-in-btn {
+  height: min-content;
+  min-height: 48px;
+  border-radius: 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: transparent;
+  color: #0a66c2;
+  margin-left: 24px;
+}
+#navbarScroll {
+  justify-content: end;
+  margin-right: 162px;
+}
+.logo-txt {
+  margin-left: 162px;
+}
+.join-now-btn {
+  height: min-content;
+  min-height: 48px;
+  border-radius: 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  padding-right: 24px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+.get-the-app {
+  border-right: solid 1px #e3e3e3;
+  border-left: solid 1px #e3e3e3;
+}
+.btn-div-mobile {
+  display: none;
+}
+@media screen and (max-width: 1182px) {
+  .logo-txt {
+    margin-left: 40px;
+  }
+  #navbarScroll {
+    margin-right: 40px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .img-wrapper {
+    justify-content: center !important;
+  }
+}
+@media screen and (max-width: 426px) {
+  .btn-div-mobile {
+    display: block;
+    display: flex;
+    gap: 5px;
+  }
+  .navbar-toggler {
+    display: none;
+  }
+  .quote-wrapper {
+    height: fit-content !important;
+    text-align: center;
+  }
+  .quote-wrapper h2 {
+    font-size: 28px;
+    margin: 0px;
+  }
+
+  .second-action-wrapper,
+  .second-action-wrapper,
+  .google-div-wrapper,
+  .action-bottom-txt {
+    width: 100% !important;
+  }
+  .action-div-wrapper {
+    padding: 0px 10px;
+  }
+  .join-now-bottom-txt {
+    margin-bottom: 20px;
+  }
+  .navbar > .container,
+  .navbar > .container-fluid,
+  .navbar > .container-lg,
+  .navbar > .container-md,
+  .navbar > .container-sm,
+  .navbar > .container-xl,
+  .navbar > .container-xxl {
+    flex-wrap: nowrap;
+  }
+  .logo-txt {
+    margin: 0px;
+  }
+  .quote-wrapper h2 {
+    font-size: 28px !important;
+  }
+  .img-wrapper {
+    padding: 20px;
+  }
+  .sign-in-btn {
+    margin: 0px;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+    min-height: 35px !important;
+  }
+  .join-now-btn {
+    margin: 0px;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+    min-height: 35px !important;
+  }
+}
+
+@media screen and (max-width: 391px) {
+  .sign-in-btn {
+    padding: 0px 10px !important;
+    font-size: 12px;
+    width: 85px;
+  }
+  .join-now-btn {
+    padding: 0px 10px !important;
+    font-size: 12px;
+    width: 85px;
+  }
+}

@@ -1,0 +1,180 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+.action-first-div-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 48px;
+}
+.quote-wrapper {
+  max-width: 572px;
+  height: 179px;
+}
+.quote-wrapper h2 {
+  color: #526a6e;
+  line-height: 1.25;
+  font-weight: 400;
+  font-size: 48px;
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell,
+    "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif;
+}
+.img-wrapper {
+  display: flex;
+  justify-content: end;
+}
+.img-wrapper img {
+  max-width: 700px;
+  width: 100%;
+  max-height: 560px;
+  height: 100%;
+}
+.google-div-wrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 400px;
+  background-color: #1a73e8;
+  border-radius: 20px;
+  align-items: center;
+  height: 40px;
+  padding-left: 12px;
+  padding-right: 1px;
+}
+.txt-img-wrapper {
+  display: flex;
+}
+.txt-wrapper h6 {
+  margin: 0px;
+  font-family: "Roboto";
+  font-size: 12px;
+  font-weight: 500;
+  color: white;
+}
+.txt-wrapper p {
+  margin: 0px;
+  font-size: 11px;
+  font-weight: 400;
+  color: #e8eaed;
+}
+.txt-img-wrapper span {
+  margin-right: 8px;
+}
+.txt-img-wrapper span svg {
+  color: white;
+  height: 20px;
+  width: 20px;
+}
+.google-img-div {
+  background-color: white;
+  border-radius: 18px;
+  height: 36px !important;
+  width: 36px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.google-img-div span svg {
+  width: 20px;
+  height: 20px;
+}
+.second-action-wrapper {
+  display: flex;
+  justify-content: space-between;
+  height: 40px;
+  width: 400px;
+  border: solid 2px #000000;
+  border-radius: 20px;
+  padding: 4.9px 20px;
+}
+.img-icon-txt-wrapper {
+  display: flex;
+}
+.img-icon-txt-wrapper span {
+  margin-right: 8px;
+}
+.img-icon-txt-wrapper h6 {
+  margin: 0px;
+  font-family: "Roboto";
+  font-size: 12px;
+  font-weight: 500;
+  color: black;
+}
+.img-icon-txt-wrapper p {
+  margin: 0px;
+  font-size: 11px;
+  font-weight: 400;
+  color: #717171;
+}
+.img-icon-txt-wrapper svg {
+  width: 28px;
+  height: 28px;
+  color: #717171;
+}
+.icon-div-wrapper svg {
+  height: 20px;
+  width: 20px;
+}
+.bi-microsoft {
+  margin-right: 28px;
+}
+.sign-in-email-wrapper {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border: solid 2px #000000;
+  border-radius: 20px;
+  text-align: center;
+}
+.sign-in-email-wrapper p {
+  margin-bottom: 0px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.action-bottom-txt {
+  width: 400px;
+  height: 52px;
+  margin: 0px;
+  font-size: 12px;
+  text-align: center;
+}
+.action-bottom-txt span {
+  color: #0a66c2;
+  font-weight: 500;
+}
+.action-div-wrapper {
+  max-width: 400px;
+  width: 100%;
+  height: 235px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+.join-now-btn {
+  position: relative;
+}
+.join-now-btn::after {
+  content: "";
+  width: 16px;
+  height: 16px;
+  border-radius: 100px;
+  background-color: #cf0007;
+  position: absolute;
+  right: -2px;
+  top: 0px;
+}
+.join-now-bottom-txt {
+  text-align: center;
+}
+.join-now-bottom-txt p {
+  margin: 0px;
+  text-align: center;
+}
+.join-now-bottom-txt p span {
+  font-weight: 600;
+}
+.join-now-bottom-txt p span a {
+  text-decoration: none;
+}
+.join-now-bottom-txt p span a:hover {
+  text-decoration: underline;
+}
